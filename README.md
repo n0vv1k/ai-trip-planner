@@ -181,11 +181,11 @@ DELETE /api/routes/{id}
 
 ### Главный экран
 
-![Главный экран](screenshots/main.png)
+![Главный экран](public/screenshots/main.png)
 
 ### Карта маршрута
 
-![Карта](screenshots/map.png)
+![Карта](public/screenshots/map.png)
 
 ---
 
